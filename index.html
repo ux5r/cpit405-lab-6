@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Workshop feedback</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="feedback.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Workshop feedback</h1>
+    <p>How was the workshop? You can vote once and leave one comment in this browser.</p>
+    <div class="votes" role="group" aria-label="Rate the workshop">
+      <button type="button" id="like">Like <span>0</span></button>
+      <button type="button" id="dislike">Dislike <span>0</span></button>
+    </div>
+    <form>
+      <label for="comment">Your comment</label>
+      <input type="text" id="comment" required maxlength="240" placeholder="Share your feedback">
+      <button id="send">Submit comment</button>
+    </form>
+    <section>
+      <h2>Comments</h2>
+      <p id="empty">No comments yet.</p>
+      <ul></ul>
+    </section>
+    <button type="button" id="reset">Reset vote and comments</button>
+    <p role="status" id="status"></p>
+  </main>
+</body>
+</html>
